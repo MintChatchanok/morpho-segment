@@ -1,20 +1,6 @@
-## Recommended project name
-
 **MorphoCheck**
 
-### Repository name
-
-`morphocheck`
-
-### Short description
-
 A pedagogical English morphological segmentation tool that distinguishes database-derived analyses from human-reviewed Modern English morphology.
-
-### GitHub About description
-
-**A teaching-oriented English morphology tool for exploring word segmentation, roots, affixes, and morphological structure using MorphoLex-based analyses and human review.**
-
-### README opening
 
 **MorphoCheck** is a pilot tool for exploring the morphological structure of English words. It was initially developed as a teaching resource for morphology courses and uses existing morphological database information as a starting point for analysis.
 
